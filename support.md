@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Monetra — Support
+title: Monetrac — Support
 ---
 
-# Monetra Support
+# Monetrac Support
 
-Monetra is an offline-first expense tracker. All your data stays on your
+Monetrac is an offline-first expense tracker. All your data stays on your
 device — there is no account, no cloud service, and nothing to reset on a
 server.
 
@@ -28,7 +28,7 @@ Use **Settings → Data → Export backup** to save a JSON backup file, and
 Your data is deleted by the operating system. Export a backup first if you
 want to keep it.
 
-**Does Monetra collect any data?**
+**Does Monetrac collect any data?**
 No. See the [Privacy Policy](./privacy-policy) — the app makes no network
 calls and collects nothing.
 

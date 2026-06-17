@@ -1,11 +1,11 @@
 ---
 layout: default
-title: Monetra — Legal & Support
+title: Monetrac — Legal & Support
 ---
 
-# Monetra
+# Monetrac
 
-Monetra is a private, offline-first expense tracker for Android and iOS.
+Monetrac is a private, offline-first expense tracker for Android and iOS.
 
 - [Privacy Policy](./privacy-policy)
 - [Terms of Service](./terms-of-service)

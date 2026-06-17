@@ -1,21 +1,21 @@
 ---
 layout: default
-title: Monetra — Terms of Service
+title: Monetrac — Terms of Service
 ---
 
-# Terms of Service — Monetra
+# Terms of Service — Monetrac
 
 **Effective date:** 2026-06-10
 **Last updated:** 2026-06-10
 
 ## 1. Acceptance
 
-By installing or using Monetra ("the app") you agree to these terms.
+By installing or using Monetrac ("the app") you agree to these terms.
 If you do not agree, do not install or use the app.
 
 ## 2. The service
 
-Monetra is an offline-first personal-finance tracker. The app runs
+Monetrac is an offline-first personal-finance tracker. The app runs
 entirely on your device. We operate no servers, no accounts, and no sync
 service in connection with this app.
 

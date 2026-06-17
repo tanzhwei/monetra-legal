@@ -1,22 +1,22 @@
 ---
 layout: default
-title: Monetra — Privacy Policy
+title: Monetrac — Privacy Policy
 ---
 
-# Privacy Policy — Monetra
+# Privacy Policy — Monetrac
 
 **Effective date:** 2026-06-10
 **Last updated:** 2026-06-10
 
 ## 1. Who we are
 
-Monetra ("the app", "we", "us") is operated by **Tan Zheng Wei**
+Monetrac ("the app", "we", "us") is operated by **Tan Zheng Wei**
 ("the operator"). Questions about this policy can be sent to
 **jtapps.studio@gmail.com**.
 
 ## 2. Summary
 
-Monetra is an offline-first personal-finance app. **We do not collect,
+Monetrac is an offline-first personal-finance app. **We do not collect,
 transmit, store on our servers, or share any personal data.** All data you
 enter — ledgers, expenses, members, settlements, notes — stays on your device.
 
